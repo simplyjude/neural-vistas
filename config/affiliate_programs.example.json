@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Example AI Tool",
+    "url": "https://example.com/?ref=your-affiliate-id",
+    "match_terms": ["ai tool", "ai note taking", "coding assistant"],
+    "cta_label": "Compare this tool",
+    "disclosure": "Disclosure: This page may contain affiliate links. If you use one, this site may receive compensation at no extra cost to you."
+  }
+]
